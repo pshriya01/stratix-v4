@@ -1,10 +1,10 @@
-import type { Meta, StoryObj } from '@storybook/react';
-import Stepper from './Stepper';
+import type { Meta, StoryObj } from "@storybook/react";
+import Stepper from "./Stepper";
 
 const meta: Meta<typeof Stepper> = {
-  title: 'Molecules/Stepper',
+  title: "Molecules/Stepper",
   component: Stepper,
-  parameters: { layout: 'centered' },
+  parameters: { layout: "centered" },
   args: {
     currentStep: 1,
     totalSteps: 5,
@@ -40,6 +40,6 @@ export const CustomLabel: Story = {
   args: {
     currentStep: 2,
     totalSteps: 4,
-    label: 'Profile Setup 2/4',
+    label: "Profile Setup 2/4",
   },
 };
