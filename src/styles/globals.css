@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom utilities that work well with Material-UI */
+@layer utilities {
+  .text-primary {
+    color: #783C91;
+  }
+  
+  .bg-primary {
+    background-color: #783C91;
+  }
+  
+  .border-primary {
+    border-color: #783C91;
+  }
+  
+  .text-secondary {
+    color: #676767;
+  }
+  
+  .font-poppins {
+    font-family: 'Poppins', -apple-system, Roboto, Helvetica, sans-serif;
+  }
+}
